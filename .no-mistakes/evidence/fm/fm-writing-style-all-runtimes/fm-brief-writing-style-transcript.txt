@@ -1,52 +1,51 @@
-ABSENT t-ship: byte-identical to base b72ed7d8 (after FM_ROOT path normalisation)
-ABSENT t-scout: byte-identical to base b72ed7d8 (after FM_ROOT path normalisation)
-ABSENT t-sm: byte-identical to base b72ed7d8 (after FM_ROOT path normalisation)
-BLANK(whitespace-only) t-ship: byte-identical to absent
-BLANK(whitespace-only) t-scout: byte-identical to absent
-BLANK(whitespace-only) t-sm: byte-identical to absent
-=== PRESENT t-ship: first 12 lines ===
-You are a crewmate: an autonomous worker agent managed by firstmate. Work on your own; do not wait for a human.
-
+### S1 absent file: ship brief has no writing-style heading
+heading count: 0
+### S2 non-blank file: ship, scout, secondmate briefs include heading + rules
+scaffolded: $LAB/data/t-ship/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+rc=0
+scaffolded: $LAB/data/t-scout/brief.md (scout; replace {TASK} and {FIRSTMATE_SPEC})
+rc=0
+scaffolded: $LAB/data/t-sm/brief.md (secondmate charter)
+rc=0
+-- t-ship
+3:# Worker writing style
+4-Use plain Australian English.
+5-No em dashes.
+6-
+-- t-scout
+3:# Worker writing style
+4-Use plain Australian English.
+5-No em dashes.
+6-
+-- t-sm
+3:# Worker writing style
+4-Use plain Australian English.
+5-No em dashes.
+6-
+### S3 blank (whitespace-only) file: ship brief identical to absent case
+scaffolded: $LAB/data/t-blank/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+rc=0
+IDENTICAL (modulo task id)
+### S4 adversarial: present but unreadable (mode 000) file -> error, no brief written
+error: $LAB/config/worker-writing-style.md must be a readable regular file
+rc=1
+ls: cannot access '$LAB/data/t-unread': No such file or directory
+error: $LAB/config/worker-writing-style.md must be a readable regular file
+rc=1
+ls: cannot access '$LAB/data/t-unread-sm': No such file or directory
+error: $LAB/config/worker-writing-style.md must be a readable regular file
+rc=1
+ls: cannot access '$LAB/data/t-unread-scout': No such file or directory
+### S5 adversarial: path is a directory
+error: $LAB/config/worker-writing-style.md must be a readable regular file
+rc=1
+ls: cannot access '$LAB/data/t-dir': No such file or directory
+### S6 adversarial: dangling symlink
+error: $LAB/config/worker-writing-style.md must be a readable regular file
+rc=1
+ls: cannot access '$LAB/data/t-dangle': No such file or directory
+### S7 symlink to readable file still renders
+scaffolded: $LAB/data/t-link/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+rc=0
 # Worker writing style
-- Use plain words.
-- No em dashes.
-
-
-# Task
-## Captain's intent
-{TASK}
-
-## Firstmate spec
---- count of '# Worker writing style': 1
-=== PRESENT t-scout: first 12 lines ===
-You are a crewmate: an autonomous worker agent managed by firstmate. Work on your own; do not wait for a human.
-
-# Worker writing style
-- Use plain words.
-- No em dashes.
-
-
-# Task
-## Captain's intent
-{TASK}
-
-## Firstmate spec
---- count of '# Worker writing style': 1
-=== PRESENT t-sm: first 12 lines ===
-You are a persistent second mate managed by the main firstmate. Work on your own; do not wait for a human.
-
-# Worker writing style
-- Use plain words.
-- No em dashes.
-
-
-At every intake, read `$FM_HOME/config/worker-writing-style.md` and apply its current contents. If the file is absent, use the embedded rules above as the fallback.
-
-
-# Charter
-Own demo.
---- count of '# Worker writing style': 1
-=== ADVERSARIAL: shell metacharacters in style file ===
-# Worker writing style
-- Literal $(touch /tmp/fm-out.X7Gfmp/pwned) and `id` and $HOME stay verbatim.
-no command executed (no pwned file)
+Linked rule.

@@ -1,0 +1,5 @@
+### Regression baseline: previous PR head e46266bb with unreadable writing-style file
+grep: $LAB/config/worker-writing-style.md: Permission denied
+scaffolded: $LAB/data/t-old/brief.md (ship, mode=local-only; replace {TASK} and {FIRSTMATE_SPEC})
+rc=0
+heading count in written brief: 0
