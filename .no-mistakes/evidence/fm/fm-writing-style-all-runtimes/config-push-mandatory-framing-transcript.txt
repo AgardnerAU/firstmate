@@ -1,0 +1,25 @@
+$ FM_HOME=<lab> bin/fm-config-push.sh  (primary config: crew-dispatch.json + worker-writing-style.md; one fake local secondmate home smtest)
+--- secondmate home config/worker-writing-style.md:
+Use plain words.
+No em dashes.
+--- reread instruction written into secondmate home:
+These inherited config files changed. Re-read and apply their exact contents at every future intake. They are defaults/rules and do not remove your judgment to choose differently when warranted.
+
+config/crew-dispatch.json
+-----BEGIN config/crew-dispatch.json-----
+{"profiles":[]}
+-----END config/crew-dispatch.json-----
+
+This inherited config file changed. Re-read and apply its exact contents at every future intake. Its rules must be applied as written and are not subject to worker discretion.
+
+config/worker-writing-style.md
+-----BEGIN config/worker-writing-style.md-----
+Use plain words.
+No em dashes.
+-----END config/worker-writing-style.md-----
+--- pointer delivered to lab steering inbox state/smtest.inbox/001.msg:
+schema=fm-task-inbox.v1
+at=2026-11-29T02:56:36Z
+body-terminator=1
+--
+[fm-from-firstmate]⁣corr=ed1652029acb1e90 CONFIG_REREAD: /tmp/fm-sm.bvJtcz/state/.fm-inherited-config-reread.20261129T025634.00000001.0RgMFK

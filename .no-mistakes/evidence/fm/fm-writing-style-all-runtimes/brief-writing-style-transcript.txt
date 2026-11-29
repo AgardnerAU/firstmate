@@ -1,0 +1,20 @@
+[absent] s brief byte-identical to base b72ed7d8: YES
+[absent] c brief byte-identical to base b72ed7d8: YES
+[absent] m brief byte-identical to base b72ed7d8: YES
+[blank] s brief byte-identical to base b72ed7d8: YES
+[blank] c brief byte-identical to base b72ed7d8: YES
+[blank] m brief byte-identical to base b72ed7d8: YES
+===== [present] s brief, first 12 lines =====
+You are a crewmate: an autonomous worker agent managed by firstmate. Work on your own; do not wait for a human.
+
+# Worker writing style
+Use plain words.
+No em dashes.
+
+
+# Task
+## Captain's intent
+{TASK}
+
+## Firstmate spec
+===== [present] c brief, first 12 lines =====

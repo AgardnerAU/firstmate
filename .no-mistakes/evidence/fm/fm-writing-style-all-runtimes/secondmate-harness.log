@@ -1,6 +1,9 @@
 ok - A1 fm-harness.sh secondmate resolves the fallback chain; crew mode unchanged
 ok - fm-harness detects only Cursor Agent CLI's exact invocation marker
 ok - C1 fm-harness.sh secondmate-model/secondmate-effort resolve the optional tokens; bare harness stays empty (backward-compat)
+ok - D1 fm-harness.sh honors a mate override line for its id and changes nothing else
+ok - D2 malformed config/secondmate-harness refuses with its line number on every read verb
+ok - D3 a config/secondmate-harness that declares no mate line is never refused
 ok - pi-signed identity: authoritative launch selection distinguishes shared wrapper ancestry
 ok - harness identity: dash-leading ps command names are basename operands, not options
 ok - B1 propagate_inheritable_config: copy, idempotence, convergence, absence-mirror, exclusion, no-op, skip diagnostics
@@ -15,6 +18,8 @@ ok - B5c spawn: explicit --backend wins over FM_BACKEND and inherited config/bac
 ok - C2 spawn: a bare harness-only secondmate-harness file launches with no model/effort flag (backward-compat)
 ok - C3 spawn: config/secondmate-harness's model token threads --model into the launch and meta
 ok - C4 spawn: config/secondmate-harness's model+effort tokens thread into the launch and meta
+ok - C10 spawn: a legacy secondmate-harness file still launches on its first line (opt-in scope)
+ok - C11 spawn: a declared pin file that is malformed refuses the spawn with its line number
 ok - C5 spawn: an explicit --model overrides config/secondmate-harness's model token; the file's effort token still applies
 ok - C6 spawn: an explicit --effort overrides config/secondmate-harness's effort token; the file's model token still applies
 ok - C7 spawn: an explicit --harness starts with clean model/effort defaults
@@ -27,7 +32,8 @@ ok - B9 bootstrap sweep defers new inherited config until the home ignores it
 ok - B10 bootstrap sweep materializes and inherits the startup-memory default while fast-forwarding
 ok - B12b backend inheritance: present values and primary absence converge exactly
 ok - C2b spawn: config/claude-permission-mode=auto reaches a Claude secondmate launch
-ok - B12c claude-permission-mode inheritance: present values and primary absence converge exactly
+ok - claude secondmate launches cover the parent-home steering inbox in auto and bypass modes
+ok - B12c approval modes follow primary values and primary absence
 ok - B12c presentation inheritance: the primary default converges on, and only an explicit opt-out propagates off
 ok - B11 bootstrap sweep surfaces config propagation failures
 ok - B11 bootstrap rereads completed config writes after partial propagation
@@ -50,3 +56,4 @@ ok - B19 bootstrap respawns before inherited-config reread
 ok - B25 spawn quarantines stale rereads without blocking relaunch
 ok - B24 bootstrap detect-only mode remains filesystem read-only
 # all fm-secondmate-harness tests passed
+exit=0

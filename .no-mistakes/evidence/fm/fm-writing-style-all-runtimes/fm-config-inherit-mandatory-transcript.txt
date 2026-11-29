@@ -1,0 +1,24 @@
+propagate rc=0
+--- report (pushed items) ---
+crew-harness	pushed	
+worker-writing-style.md	pushed	
+secondmate home received exact worker-writing-style.md bytes
+write_reread rc=0
+--- emitted reread instruction delivered to the live secondmate ---
+These inherited config files changed. Re-read and apply their exact contents at every future intake. They are defaults/rules and do not remove your judgment to choose differently when warranted.
+
+config/crew-harness
+-----BEGIN config/crew-harness-----
+codex
+-----END config/crew-harness-----
+
+This inherited config file changed. Re-read and apply its exact contents at every future intake. Its rules must be applied as written and are not subject to worker discretion.
+
+config/worker-writing-style.md
+-----BEGIN config/worker-writing-style.md-----
+- Use plain words.
+- No em dashes.
+-----END config/worker-writing-style.md-----
+--- remote nudge marker persisted for a remote route ---
+nudge_write rc=0
+message=Firstmate instructions or inherited config changed on this host. Re-read AGENTS.md and the inherited config files before further work. At every future intake, read config/worker-writing-style.md when present and apply its exact contents. Its writing rules must be applied as written and are not subject to worker discretion.

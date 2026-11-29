@@ -32,3 +32,4 @@ ok - R10 a host too old for a parent-targeted sync is reported with the command 
 ok - R11 a remote home is nudged only for an owed reread or a real instruction change, never for a cut-off attempt that changed nothing
 ok - R9 a remote launch leaves the home on the parent's commit while an ordinary spawn follows its own checkout
 # all fm-secondmate-sync tests passed
+rc=0
