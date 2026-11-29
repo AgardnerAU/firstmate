@@ -1,0 +1,13 @@
+diff --git a/.pi/extensions/fm-primary-pi-watch.ts b/.pi/extensions/fm-primary-pi-watch.ts
+index ae14f2d9..efb60bb9 100644
+--- a/.pi/extensions/fm-primary-pi-watch.ts
++++ b/.pi/extensions/fm-primary-pi-watch.ts
+@@ -1297,7 +1297,7 @@ export default function (pi: ExtensionAPI) {
+     };
+     armChild.on("close", finishArm);
+     armChild.on("exit", (code: number | null, signal: NodeJS.Signals | null) => {
+-      setImmediate(() => finishArm(code, signal));
++      finishArm(code, signal);
+     });
+     armChild.on("error", (error: Error) => {
+       if (settled) return;

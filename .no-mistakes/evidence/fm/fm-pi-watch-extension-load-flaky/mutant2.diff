@@ -1,0 +1,13 @@
+diff --git a/.pi/extensions/fm-primary-pi-watch.ts b/.pi/extensions/fm-primary-pi-watch.ts
+index ae14f2d9..bec4be60 100644
+--- a/.pi/extensions/fm-primary-pi-watch.ts
++++ b/.pi/extensions/fm-primary-pi-watch.ts
+@@ -1270,7 +1270,7 @@ export default function (pi: ExtensionAPI) {
+       releaseChild();
+       const classification = classifyClose(stdout, stderr, code, signal);
+       const predecessor = String(armChild.pid ?? "");
+-      if (classification.kind === "actionable") {
++      if (false && classification.kind === "actionable") {
+         const pending = armPendingActionable.get(armChild) ?? createPendingActionable(classification.message, predecessor);
+         enqueuePendingActionable(owner, pending);
+         if (!generationIsLive(owner)) return;
