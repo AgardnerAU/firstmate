@@ -17,4 +17,3 @@ ok - build fails when reconcile cannot prove a live listener
 ok - every decision card carries exactly one reconcile choice
 ok - build refuses a payload that occupies the reserved reconcile value
 ok - build reserves reconcile across non-decision cards
-exit=0

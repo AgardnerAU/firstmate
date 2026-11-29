@@ -1,0 +1,17 @@
+generated=2026-11-29T00:44:57Z  viewer TZ=Australia/Sydney now=2026-11-29 13:24 AEDT
+board: /tmp/fm-live-board.CCpRI0/live/.lavish/bearings-board.html
+session:
+  status: opened
+session: live
+served: /tmp/fm-live-board.CCpRI0/live/.lavish/bearings-board.html
+bound: lavish-63dd5c1627345f5e
+armed: lavish-63dd5c1627345f5e
+build rc=0
+rendered freshness in DOM:
+<p class="bb-freshness" id="bb-freshness" aria-live="polite">Updated 11:44 AM · 1 h 40 min ago</p>
+rendered decision card titles:
+Adopt perishable-first admission?
+--- adversarial: zone-less generated timestamp
+fm-bearings-board: board data does not satisfy fm-bearings-board.v1: /tmp/fm-live-board.CCpRI0/bad/bad.json
+bad build rc=1
+no board file written
