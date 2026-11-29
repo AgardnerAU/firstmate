@@ -1,0 +1,37 @@
+helper: ~/.no-mistakes/evidence/01M8JV76C76A0XV3WXA60SKMZG/prefix-fm-local-llm.py
+
+## S1 FM_ROOT_OVERRIDE only -> selected home's endpoint
+ env: {'FM_ROOT_OVERRIDE': '$TMP/rootsel'}
+ exit=1
+ stdout=''
+ stderr='fm-local-llm: missing ~/.no-mistakes/evidence/config/local-llm.json; set base_url and model in config/local-llm.json'
+ endpoint hits=[]
+
+## S2 FM_HOME beats FM_ROOT_OVERRIDE
+ env: {'FM_ROOT_OVERRIDE': '$TMP/rootsel', 'FM_HOME': '$TMP/fmhome'}
+ exit=0
+ stdout='- served by home endpoint'
+ stderr=''
+ endpoint hits=[('home', '/v1/chat/completions', 'home-model')]
+
+## S3 FM_CONFIG_OVERRIDE beats both
+ env: {'FM_ROOT_OVERRIDE': '$TMP/rootsel', 'FM_HOME': '$TMP/fmhome', 'FM_CONFIG_OVERRIDE': '$TMP/cfgov/config'}
+ exit=0
+ stdout='- served by cfg endpoint'
+ stderr=''
+ endpoint hits=[('cfg', '/v1/chat/completions', 'cfg-model')]
+
+## S4 adversarial: FM_ROOT_OVERRIDE to unconfigured home -> missing-config error naming it, no request
+ env: {'FM_ROOT_OVERRIDE': '$TMP/emptyroot'}
+ exit=1
+ stdout=''
+ stderr='fm-local-llm: missing ~/.no-mistakes/evidence/config/local-llm.json; set base_url and model in config/local-llm.json'
+ endpoint hits=[]
+
+## S5 no FM_* vars -> falls back to code checkout config
+ env: {}
+ exit=1
+ stdout=''
+ stderr='fm-local-llm: missing ~/.no-mistakes/evidence/config/local-llm.json; set base_url and model in config/local-llm.json'
+ endpoint hits=[]
+
