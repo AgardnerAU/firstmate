@@ -29,6 +29,7 @@ ok - Pi scheduled retry starts a fresh arm instead of stalling on a dead child
 ok - Pi deferred close starts a fresh arm instead of stalling on a dead child
 ok - Pi teardown reaps a failed case's orphaned poller as a process group
 ok - Pi hung successor falls back to one typed actionable wake
+ok - Pi rerun stops a TERM-ignoring successor before retrying
 ok - Pi unretired successor falls back without an overlapping retry
 ok - Pi late unretired closes resume classified supervision
 ok - Pi clean empty close triggers a bounded continuity retry
@@ -74,4 +75,4 @@ ok - OpenCode watcher plugin coordinates with the turn-end guard
 ok - OpenCode healthy arm output does not suppress the turn-end guard
 ok - OpenCode turn-end guard survives an encoder that never reads stdin
 ok - Pi suite leaves no orphaned process from its temporary root
-rc=0 elapsed=91s
+exit=0 elapsed=91s
