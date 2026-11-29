@@ -1,0 +1,9 @@
+session=fm-lab-gate5805-1214747-28445
+live e2e exit=0
+probe: claude initial status=idle
+probe: claude status before inject=idle
+target_harness=claude
+inject=refused failure=deferred: supervisor composer not confirmed-empty (state=pending: unsubmitted text in the composer)
+probe: typed sends during inject=0 records=0
+busy probe rc=1
+teardown rc=1

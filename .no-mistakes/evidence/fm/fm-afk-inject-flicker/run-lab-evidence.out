@@ -1,0 +1,11 @@
+session=fm-lab-gate5805ev-2676553-20032
+live e2e run 1 exit=0
+live e2e run 2 exit=0
+probe: claude initial status=idle
+probe: claude status before inject=working
+target_harness=claude
+inject=refused failure=deferred: supervisor pane busy (agent mid-turn)
+probe: typed sends during inject=0 records=0
+busy probe rc=0
+teardown rc=0
+exit=0

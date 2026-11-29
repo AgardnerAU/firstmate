@@ -1,0 +1,40 @@
+
+ ▐▛███▛█   Claude Code v2.1.332
+▝▜██████▀  Opus 5.5 · CVP: Defense Access · Claude Ultra
+ ▝▝   ▝▝   /tmp/fm-gate-probe.Tw1Stx/project
+
+⚠ Your login expires in 3 days · run /login to renew
+
+❯ Use the Bash tool to run exactly: sleep 60 ; then reply ok
+
+  Running 1 shell command…
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+✢ Discombobulating…
+                                                                                                   ◐ medium · /effort
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+❯
+───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────
+  Model: Opus 5.5 | Ctx: 0 | ⎇ no git | (no git)
+  ⏵⏵ bypass permissions on (shift+tab to cycle) · esc to interrupt · ← for agents

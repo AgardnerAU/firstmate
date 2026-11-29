@@ -103,7 +103,7 @@ ok - a permanent classification failure is reported, acknowledged, and never adv
 ok - the away-mode catch-all scan surfaces a masked event once
 ok - fresh away entries inherit presented status; restarts and new appends keep distinct positions
 ok - a duplicate presentation cursor row skips only that task; other tasks seed and startup continues
-ok - a malformed presentation cursor manifest is logged once and startup continues
+ok - a malformed presentation cursor row skips only that task; valid tasks keep their presented offset
 ok - a legacy cursor failure is logged without blaming a missing manifest
 ok - classify_stale dedupes against the signal path seen marker
 ok - AFK nonterminal working:+merged keeps wedge aging and re-escalates at bound
