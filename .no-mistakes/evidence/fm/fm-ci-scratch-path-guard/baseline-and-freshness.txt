@@ -1,0 +1,13 @@
+== Baseline: old guard (base commit) with .tmp-ax/.tasks.toml tracked
+old guard: passes -> misses .tmp-ax/.tasks.toml
+== Branch freshness
+fatal: Not a valid object name main
+merge-base(HEAD, main)=
+fatal: ambiguous argument 'main': unknown revision or path not in the working tree.
+Use '--' to separate paths from revisions, like this:
+'git <command> [<revision>...] -- [<file>...]'
+main=main
+== Branch freshness
+37d01262a1c99197f6f13a5ff0784660289c567d f60103d49e62b7481997d05af31b1f78a441201d b72ed7d83ac46402a1ef5c05af22987d802b0ba7 Merge upstream main into fm/fm-ci-scratch-path-guard
+base b72ed7d8 is ancestor of HEAD:
+yes

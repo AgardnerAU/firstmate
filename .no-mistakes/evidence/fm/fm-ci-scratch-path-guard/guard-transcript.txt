@@ -1,0 +1,22 @@
+== S1: tree at target commit (merged with upstream main)
+exit=0
+== S2: .tmp-ax/.tasks.toml tracked (PR 3053 regression)
+::error::Tracked paths outside the root allow-list (personal fleet or scratch paths?):
+.tmp-ax/.tasks.toml
+exit=1
+== S3: data/a, state/b, .no-mistakes/x tracked (personal fleet paths)
+::error::Tracked paths outside the root allow-list (personal fleet or scratch paths?):
+.no-mistakes/x
+data/a
+state/b
+exit=1
+== S4: adversarial: path with spaces, lookalike root names
+::error::Tracked paths outside the root allow-list (personal fleet or scratch paths?):
+.tasks.toml.bak
+docsx/y
+weird dir/f
+exit=1
+== S5: legitimate new file under allow-listed root
+exit=0
+== S6: clean again
+exit=0
